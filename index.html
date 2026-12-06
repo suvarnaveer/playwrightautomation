@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f3ed" />
+    <title>Sign in | Study Hall</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #1c2924;
+        --muted: #65736b;
+        --paper: #f4f3ed;
+        --white: #fffefa;
+        --green: #21483b;
+        --lime: #d7ed76;
+        --line: #d8ddd5;
+        --coral: #d46b4f;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+        color: var(--ink);
+        background: var(--paper);
+        font-family: "DM Sans", sans-serif;
+      }
+
+      button, input { font: inherit; }
+
+      .page {
+        display: grid;
+        grid-template-columns: minmax(340px, 0.94fr) minmax(440px, 1.06fr);
+        min-height: 100vh;
+        padding: 18px;
+        gap: 18px;
+      }
+
+      .visual {
+        position: relative;
+        display: flex;
+        min-height: 700px;
+        overflow: hidden;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: clamp(28px, 4vw, 58px);
+        color: #fffefa;
+        background: var(--green);
+        isolation: isolate;
+      }
+
+      .visual::before {
+        position: absolute;
+        z-index: -2;
+        inset: 0;
+        background: linear-gradient(180deg, rgb(20 43 34 / 28%), rgb(20 43 34 / 74%)),
+          url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1600&q=85") center / cover;
+        content: "";
+        animation: image-arrive 900ms ease-out both;
+      }
+
+      .brand {
+        display: inline-flex;
+        width: fit-content;
+        align-items: center;
+        gap: 11px;
+        color: inherit;
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: 0;
+        text-decoration: none;
+      }
+
+      .brand-mark {
+        display: grid;
+        width: 35px;
+        aspect-ratio: 1;
+        place-items: center;
+        color: var(--ink);
+        background: var(--lime);
+        border-radius: 50%;
+        font-family: "DM Serif Display", serif;
+        font-size: 21px;
+        line-height: 1;
+      }
+
+      .visual-copy { max-width: 510px; animation: rise-in 650ms 100ms both; }
+
+      .eyebrow {
+        margin: 0 0 18px;
+        color: var(--lime);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      .visual h1 {
+        max-width: 520px;
+        margin: 0;
+        font-family: "DM Serif Display", Georgia, serif;
+        font-size: clamp(44px, 5.2vw, 76px);
+        font-weight: 400;
+        line-height: 0.99;
+      }
+
+      .visual-note {
+        max-width: 340px;
+        margin: 24px 0 0;
+        color: rgb(255 254 250 / 80%);
+        font-size: 15px;
+        line-height: 1.7;
+      }
+
+      .visual-footer {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: rgb(255 254 250 / 76%);
+        font-size: 12px;
+      }
+
+      .footer-dot { width: 7px; height: 7px; background: var(--lime); border-radius: 50%; }
+
+      .form-side {
+        display: grid;
+        min-height: 700px;
+        place-items: center;
+        padding: clamp(24px, 5vw, 76px);
+        background: var(--white);
+      }
+
+      .form-wrap { width: min(100%, 410px); animation: rise-in 650ms 180ms both; }
+
+      .mobile-brand { display: none; }
+
+      .form-kicker {
+        margin: 0 0 11px;
+        color: var(--coral);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+      }
+
+      h2 {
+        margin: 0;
+        font-family: "DM Serif Display", Georgia, serif;
+        font-size: clamp(34px, 3.2vw, 43px);
+        font-weight: 400;
+        letter-spacing: 0;
+        line-height: 1.1;
+      }
+
+      .intro { margin: 12px 0 34px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+
+      .field { margin: 0 0 20px; }
+
+      .field label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 13px;
+        font-weight: 600;
+      }
+
+      .field input {
+        width: 100%;
+        height: 52px;
+        padding: 0 15px;
+        color: var(--ink);
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 3px;
+        outline: none;
+        transition: border-color 150ms ease, box-shadow 150ms ease;
+      }
+
+      .field input::placeholder { color: #9aa39c; }
+      .field input:focus { border-color: var(--green); box-shadow: 0 0 0 3px rgb(33 72 59 / 12%); }
+
+      .password-control { position: relative; }
+      .password-control input { padding-right: 68px; }
+
+      .reveal-button {
+        position: absolute;
+        top: 50%;
+        right: 12px;
+        padding: 6px;
+        color: var(--green);
+        background: transparent;
+        border: 0;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 700;
+        transform: translateY(-50%);
+      }
+
+      .form-options { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 2px 0 26px; }
+
+      .remember {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        color: #48564e;
+        cursor: pointer;
+        font-size: 13px;
+      }
+
+      .remember input { width: 16px; height: 16px; margin: 0; accent-color: var(--green); }
+
+      .text-button {
+        padding: 0;
+        color: var(--green);
+        background: transparent;
+        border: 0;
+        cursor: pointer;
+        font-size: 13px;
+        font-weight: 700;
+        text-decoration: underline;
+        text-decoration-color: #b7c8bd;
+        text-underline-offset: 3px;
+      }
+
+      .submit-button {
+        display: flex;
+        width: 100%;
+        height: 52px;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 18px;
+        color: #fffefa;
+        background: var(--green);
+        border: 0;
+        border-radius: 3px;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 700;
+        transition: background 150ms ease, transform 150ms ease;
+      }
+
+      .submit-button:hover { background: #173a2e; transform: translateY(-1px); }
+      .submit-button span:last-child { color: var(--lime); font-size: 19px; }
+
+      .message { min-height: 20px; margin: 12px 0 0; color: #8c4838; font-size: 12px; line-height: 1.5; }
+
+      .signup-line { margin: 28px 0 0; color: var(--muted); font-size: 13px; text-align: center; }
+      .signup-line button { margin-left: 4px; }
+
+      .privacy-note { margin: 50px 0 0; color: #8a948d; font-size: 11px; line-height: 1.6; text-align: center; }
+
+      @keyframes rise-in {
+        from { opacity: 0; transform: translateY(12px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      @keyframes image-arrive { from { opacity: 0.65; transform: scale(1.025); } to { opacity: 1; transform: scale(1); } }
+
+      @media (max-width: 850px) {
+        .page { grid-template-columns: minmax(280px, 0.78fr) minmax(380px, 1fr); padding: 10px; gap: 10px; }
+        .visual, .form-side { min-height: calc(100vh - 20px); }
+        .visual { padding: 30px; }
+        .form-side { padding: 32px; }
+      }
+
+      @media (max-width: 680px) {
+        .page { display: block; min-height: 100vh; padding: 0; }
+        .visual { display: none; }
+        .form-side { display: block; min-height: 100vh; padding: 28px 22px 24px; }
+        .form-wrap { width: min(100%, 440px); margin: 0 auto; padding-top: 20px; }
+        .mobile-brand { display: inline-flex; margin-bottom: 54px; color: var(--ink); }
+        .intro { margin-bottom: 30px; }
+        .privacy-note { margin-top: 40px; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="visual" aria-label="Study Hall">
+        <a class="brand" href="#" aria-label="Study Hall home">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span>study hall</span>
+        </a>
+        <div class="visual-copy">
+          <p class="eyebrow">A little more focus, every day</p>
+          <h1>Make room<br />for what<br />you'll learn.</h1>
+          <p class="visual-note">Your corner of the internet for curious minds and considered progress.</p>
+        </div>
+        <div class="visual-footer"><span class="footer-dot" aria-hidden="true"></span> Your next good idea starts here.</div>
+      </section>
+
+      <section class="form-side" aria-labelledby="form-title">
+        <div class="form-wrap">
+          <a class="brand mobile-brand" href="#" aria-label="Study Hall home">
+            <span class="brand-mark" aria-hidden="true">S</span>
+            <span>study hall</span>
+          </a>
+          <p class="form-kicker" id="form-kicker">Your desk is waiting</p>
+          <h2 id="form-title">Welcome back</h2>
+          <p class="intro" id="form-intro">Sign in to pick up where you left off.</p>
+
+          <form id="auth-form">
+            <div class="field">
+              <label for="username">Username</label>
+              <input id="username" name="username" type="text" placeholder="Your username" autocomplete="username" required />
+            </div>
+            <div class="field">
+              <label for="password">Password</label>
+              <div class="password-control">
+                <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required />
+                <button class="reveal-button" id="reveal-password" type="button" aria-pressed="false">Show</button>
+              </div>
+            </div>
+            <div class="form-options">
+              <label class="remember" for="remember-me">
+                <input id="remember-me" name="remember-me" type="checkbox" />
+                <span>Remember me</span>
+              </label>
+              <button class="text-button" id="forgot-password" type="button">Forgot password?</button>
+            </div>
+            <button class="submit-button" type="submit"><span id="submit-label">Sign in</span><span aria-hidden="true">&#8594;</span></button>
+            <p class="message" id="form-message" role="status" aria-live="polite"></p>
+          </form>
+
+          <p class="signup-line"><span id="signup-prompt">New around here?</span><button class="text-button" id="signup-toggle" type="button">Sign up</button></p>
+          <p class="privacy-note">This is a front-end demo. Sign-in and account creation are not connected to a service.</p>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const authForm = document.querySelector("#auth-form");
+      const passwordInput = document.querySelector("#password");
+      const revealButton = document.querySelector("#reveal-password");
+      const signupToggle = document.querySelector("#signup-toggle");
+      const formMessage = document.querySelector("#form-message");
+      const isSignup = { value: false };
+
+      revealButton.addEventListener("click", () => {
+        const shouldReveal = passwordInput.type === "password";
+        passwordInput.type = shouldReveal ? "text" : "password";
+        revealButton.textContent = shouldReveal ? "Hide" : "Show";
+        revealButton.setAttribute("aria-pressed", String(shouldReveal));
+      });
+
+      signupToggle.addEventListener("click", () => {
+        isSignup.value = !isSignup.value;
+        document.querySelector("#form-kicker").textContent = isSignup.value ? "Start something good" : "Your desk is waiting";
+        document.querySelector("#form-title").textContent = isSignup.value ? "Create your account" : "Welcome back";
+        document.querySelector("#form-intro").textContent = isSignup.value
+          ? "Make a little space for your next big idea."
+          : "Sign in to pick up where you left off.";
+        document.querySelector("#submit-label").textContent = isSignup.value ? "Create account" : "Sign in";
+        document.querySelector("#signup-prompt").textContent = isSignup.value ? "Already have an account?" : "New around here?";
+        signupToggle.textContent = isSignup.value ? "Sign in" : "Sign up";
+        passwordInput.autocomplete = isSignup.value ? "new-password" : "current-password";
+        formMessage.textContent = "";
+      });
+
+      document.querySelector("#forgot-password").addEventListener("click", () => {
+        formMessage.textContent = "Password recovery is not available in this demo.";
+      });
+
+      authForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        formMessage.textContent = isSignup.value
+          ? "Account creation is not connected to a service yet."
+          : "Sign-in is not connected to an authentication service yet.";
+      });
+    </script>
+  </body>
+</html>
