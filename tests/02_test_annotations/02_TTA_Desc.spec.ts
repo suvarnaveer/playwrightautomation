@@ -8,10 +8,10 @@ test.describe('login', () => {
     test('invalid test', async ({ page }) => {
         await page.goto('https://app.thetestingacademy.com/playwright/ttacart/');
     });
-    test.fixme('invalid test', async ({ page }) => {
+    test.fixme('invalid test marked fixme', async ({ page }) => {
         await page.goto('https://app.thetestingacademy.com/playwright/ttacart/');
     });
-    test.skip('invalid test', async ({ page }) => {
+    test.skip('invalid test marked skipped', async ({ page }) => {
         await page.goto('https://app.thetestingacademy.com/playwright/ttacart/');
     });
 });
