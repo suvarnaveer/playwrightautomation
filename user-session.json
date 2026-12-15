@@ -1,0 +1,312 @@
+{
+  "cookies": [
+    {
+      "name": "_ga",
+      "value": "GA1.2.311206971.1797327297",
+      "domain": ".wingify.com",
+      "path": "/",
+      "expires": 1831887297.143596,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gid",
+      "value": "GA1.2.1940299061.1797327297",
+      "domain": ".wingify.com",
+      "path": "/",
+      "expires": 1797413697,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_vwo_uuid",
+      "value": "J509271CA41944F19A24D0C5C6ED7BFD9",
+      "domain": ".wingify.com",
+      "path": "/",
+      "expires": 1828863297,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://wingify.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "_vis_opt_s",
+      "value": "1%7C",
+      "domain": ".wingify.com",
+      "path": "/",
+      "expires": 1805967297,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://wingify.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "_vis_opt_test_cookie",
+      "value": "1",
+      "domain": ".wingify.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://wingify.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "_vwo_ssm",
+      "value": "1",
+      "domain": ".wingify.com",
+      "path": "/",
+      "expires": 1828863297,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://wingify.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "IDE",
+      "value": "AHWqTUm88wzMV9YC7gSJFdCpoc20PxUaFiu5hj9giD1AMaAoBiClZKA_dxijIcHR",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1831887298.63053,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_gat",
+      "value": "1",
+      "domain": ".wingify.com",
+      "path": "/",
+      "expires": 1797327358,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "YSC",
+      "value": "h63dq2-Es4g",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://wingify.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "VISITOR_INFO1_LIVE",
+      "value": "3joHZ79m86A",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812879299.040343,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://wingify.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "VISITOR_PRIVACY_METADATA",
+      "value": "CgJJThIEGgAgQQ%3D%3D",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812879299.040361,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://wingify.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "__Secure-YNID",
+      "value": "CtoBCAUSjAEBrdpOCTN5hIv_I9E_Z5ZCbtqltEejL53ElXcQrfCtoj_X1-j5mXnQufcyAsEgBsyALA_-Xs_jeuz0YXURyHBSCiLLWBKZ8KP8W5QTNchxTtyDQzge5iKrpqmk3sQrQ5iQsXqICJV8g3dZBoUJ1s1IdBIZl-Pc-e98NvknSWHD27OfhnZUfDujHFAFsSgFMkUBzx8w6qoslvurKgfBfQU6-2boWgGGJV-JGyLTbll_tFWkH_GBmO-wlD8Rm_wddSDdXOsMLO67viLnWDMqIGIAcaZrHQs",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812879299.040259,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://wingify.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "__Secure-ROLLOUT_TOKEN",
+      "value": "CPbllcPWhKqm9gEQjdW--Y3VmAMYlKvJ-Y3VmAM%3D",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1812879299.040307,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://wingify.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "_ga_LBVC51CNX9",
+      "value": "GS2.2.s1797327299$o1$g1$t1797327299$j60$l0$h0",
+      "domain": ".wingify.com",
+      "path": "/",
+      "expires": 1831887299.167055,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.488537766.1797327298.1076531324.1797327300.1797327299",
+      "domain": ".wingify.com",
+      "path": "/",
+      "expires": 1805103298,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "vwo_ca",
+      "value": "1315884",
+      "domain": "app.wingify.com",
+      "path": "/",
+      "expires": 1797334502.584857,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "vwo",
+      "value": "eyJ1c2VySWQiOiIxODM3NDkxIiwiYWNjb3VudElkIjoiMTMxNTg4NCIsInRva2VuIjoiSjVJaldPNklsQmZhTzhlUzJkOWVQdndoN3AzNWtTZ3dFSklOUzBINUE5WFRROUpJWlNUUVFKMm9UckEwZ3lENTF4WDBHRUstSGNCcXBPVFU0eldCVEEiLCJ2YWxpZGl0eSI6IjcyMDAiLCJ2ZXJzaW9uIjoxLCJoYXNoIjoiZDM4ZmQ1OTAwMTEzZmYzNjc3M2VjMTk4YzgxMGUzOTk3ZjEzYTc2MiJ9",
+      "domain": "app.wingify.com",
+      "path": "/",
+      "expires": 1797334502.584876,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://wingify.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "vwo",
+      "value": "eyJ1c2VySWQiOiIxODM3NDkxIiwiYWNjb3VudElkIjoiMTMxNTg4NCIsInRva2VuIjoiSjVJaldPNklsQmZhTzhlUzJkOWVQdndoN3AzNWtTZ3dFSklOUzBINUE5WFRROUpJWlNUUVFKMm9UckEwZ3lENTF4WDBHRUstSGNCcXBPVFU0eldCVEEiLCJ2YWxpZGl0eSI6IjcyMDAiLCJ2ZXJzaW9uIjoxLCJoYXNoIjoiZDM4ZmQ1OTAwMTEzZmYzNjc3M2VjMTk4YzgxMGUzOTk3ZjEzYTc2MiJ9",
+      "domain": "app.wingify.com",
+      "path": "/",
+      "expires": 1797334502.584886,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "XSRF-TOKEN",
+      "value": "f384cff565279f11bc0bf9dabd5140bbce989dcb",
+      "domain": "app.wingify.com",
+      "path": "/",
+      "expires": 1797334502.584895,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lang",
+      "value": "en",
+      "domain": "app.wingify.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_vwo_ds",
+      "value": "3%241797327297%3A28.77715981%3A%3A%3A%3A%3A1797327297%3A1797327297%3A1%3A511_1797327297%3A511_1797327297281_1_1_1_1_1_1797327297281%3A%3A2",
+      "domain": ".wingify.com",
+      "path": "/",
+      "expires": 1805103303,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://wingify.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "_vwo_sn",
+      "value": "0%3A2%3A%3A%3A1%3A%3A4%3A%3Ahttps%253A%252F%252Fapp.wingify.com%252F%2523%252Flogin%3A%3A%3A%3A2",
+      "domain": ".wingify.com",
+      "path": "/",
+      "expires": 1797329103,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://wingify.com",
+      "_crHasCrossSiteAncestor": false
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://app.wingify.com",
+      "localStorage": [
+        {
+          "name": "lastDataRegionCacheKey",
+          "value": "AS01"
+        },
+        {
+          "name": "previousLoginDetails",
+          "value": "{\"email\":\"kasbpj80728@aiaur.com\",\"state\":\"normal\",\"userId\":1837491}"
+        },
+        {
+          "name": "isCachedLoad",
+          "value": "1"
+        },
+        {
+          "name": "dataRegionCacheKey-kasbpj80728@aiaur.com",
+          "value": "{\"accountId\":1315884,\"region\":\"AS01\"}"
+        },
+        {
+          "name": "ls.PendingSegmentEventsKey-8w79y12e90ru4yt8g75th3289",
+          "value": "[[\"App Logged in\",null]]"
+        },
+        {
+          "name": "vwo-theme",
+          "value": "auto"
+        },
+        {
+          "name": "_vwo_eventHist",
+          "value": "{\"session\":{\"vwo_pageView\":[{\"page\":{\"url\":\"https://app.wingify.com/#/login\",\"referrerUrl\":\"\",\"cnnUrl\":\"https://app.vwo.com/\",\"lv\":\"phkiM0tu\",\"pv\":1},\"VWO\":{\"firedTime\":1797327297276},\"cnt\":1,\"ts\":1797327297276}],\"vwo_dom_click\":[{\"target\":\"#js-login-btn > span:nth-of-type(2)\",\"page\":{},\"ts\":1797327299583}]}}"
+        },
+        {
+          "name": "ls.isNavCollapsed",
+          "value": "false"
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":0,\"timeouts\":0,\"errors\":0,\"eopCount\":0,\"creationTimeMs\":1797327298397},\"expires\":1805103298397},\"gsid_dc\":{\"value\":{\"joinId\":\"OmDujGU8Pw6fN2CVfndOd1-4hUteiqn2kA\",\"lastJoinedTimeMs\":1797327298400},\"expires\":1797327598400}}"
+        },
+        {
+          "name": "vwoSn",
+          "value": "{\"cu\":\"https%3A%2F%2Fapp.wingify.com%2F%23%2Flogin\",\"r\":\"\",\"lt\":\"1797327300\",\"v\":\"0.1.0\"}"
+        },
+        {
+          "name": "accountId",
+          "value": "1315884"
+        }
+      ]
+    },
+    {
+      "origin": "https://www.youtube.com",
+      "localStorage": [
+        {
+          "name": "yt-icons-last-purged",
+          "value": "1789810499235"
+        },
+        {
+          "name": "ytidb::LAST_RESULT_ENTRY_KEY",
+          "value": "{\"data\":{\"hasSucceededOnce\":true},\"expiration\":1799919301545,\"creation\":1797327301545}"
+        }
+      ]
+    }
+  ]
+}
