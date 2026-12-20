@@ -22,7 +22,7 @@ export default defineConfig({
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? 1 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
-  reporter: process.argv.includes('--list')?'list' : [
+  reporter: process.argv.includes('--list') ? 'list' : [
     ['./utils/CustomReporter.ts'],
     ['allure-playwright'],
     ['html', { outputFolder: 'playwright-report', open: 'never' }],
@@ -36,13 +36,18 @@ export default defineConfig({
     trace: 'off',
     screenshot: 'on',
     video: 'off',
+    headless: false
   },
 
   /* Configure projects for major browsers */
   projects: [
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
+      use: {
+        ...devices['Desktop Chrome'],
+        viewport: { width: 1920, height: 1080 }
+      },
+
     },
 
     // {
